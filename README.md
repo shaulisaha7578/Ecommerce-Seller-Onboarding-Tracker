@@ -74,4 +74,31 @@ Provides visibility into onboarding-related operational issues and their resolut
 
 ## Key Business Applications
 
-- **Seller Onboarding Management:** Monitoring verification and
+- **Seller Onboarding Management:** Monitoring verification and implementation milestones.
+- **Launch Readiness:** Identifying sellers with completed onboarding requirements.
+- **Catalogue Quality Control:** Detecting incomplete or incorrect product listings.
+- **Issue Management:** Tracking operational blockers, priorities and resolution progress.
+- **Operational Monitoring:** Providing structured visibility into onboarding timelines and pending activities.
+
+## Project Outcomes
+
+- Developed a structured tracking system across three operational workflows.
+- Automated seller onboarding status and launch-readiness calculations.
+- Implemented formula-based product catalogue error detection.
+- Created an issue tracking mechanism with priority classification and team allocation.
+- Established seller-level traceability across onboarding, catalogue and issue records.
+
+## Tools Used
+
+- Microsoft Excel Online
+- Excel formulas and functions
+- Spreadsheet-based operational tracking
+
+## Repository Contents
+
+- `Seller_Onboarding_Tracker.xlsx` – Complete Excel workbook containing all three worksheets.
+- `README.md` – Project documentation.
+
+## Data Disclaimer
+
+All seller, product and issue records in this project are simulated and created solely for portfolio demonstration and learning purposes. They do not represent actual marketplace sellers, transactions or operational performance.
